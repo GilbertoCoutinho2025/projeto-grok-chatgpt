@@ -1,302 +1,173 @@
-/* =========================
+/* =====================================================
    RESET BÁSICO
-   Remove padrões do navegador
-========================= */
-
-/* O * seleciona TODOS os elementos da página */
+   Remove estilos padrão do navegador
+===================================================== */
 * {
-    margin: 0;               /* Remove margens externas padrão */
-    padding: 0;              /* Remove espaçamentos internos padrão */
-    box-sizing: border-box;  /* Inclui padding e borda no cálculo do tamanho */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* =========================
-   BODY = CORPO DO SITE
-========================= */
-
+/* =====================================================
+   BODY
+===================================================== */
 body {
-    font-family: 'Segoe UI', Arial, sans-serif; 
-    /* Fonte principal do site, com alternativas */
-
+    font-family: 'Segoe UI', Arial, sans-serif;
     background: linear-gradient(to bottom, #0f172a, #1e3a8a, #60a5fa);
-    /* Fundo em degradê vertical (escuro → claro) */
-
-    color: #e2e8f0; 
-    /* Cor padrão do texto (claro para contraste) */
-
-    font-size: 1.6rem; 
-    /* Tamanho base do texto */
-
-    line-height: 2.4rem; 
-    /* Espaçamento entre linhas */
-
-    min-height: 100vh; 
-    /* Altura mínima = altura total da tela */
-
-    text-align: center; 
-    /* Centraliza todos os textos por padrão */
+    color: #e2e8f0;
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+    min-height: 100vh;
+    text-align: center;
 }
 
-/* =========================
+/* =====================================================
    HEADER FIXO
-========================= */
-
+===================================================== */
 header {
-    position: fixed; 
-    /* Fica fixo no topo da tela */
-
-    top: 0; 
-    /* Gruda no topo */
-
-    width: 100%; 
-    /* Ocupa toda a largura */
-
-    background: #000000dd; 
-    /* Preto com transparência */
-
-    padding: 1.5rem 2rem; 
-    /* Espaçamento interno */
-
-    display: flex; 
-    /* Ativa Flexbox */
-
-    justify-content: space-between; 
-    /* Um item à esquerda e outro à direita */
-
-    align-items: center; 
-    /* Centraliza verticalmente */
-
-    z-index: 1000; 
-    /* Fica acima de outros elementos */
-
-    backdrop-filter: blur(10px); 
-    /* Efeito de vidro fosco */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
 }
 
-/* =========================
-   LOGO
-========================= */
-
+/* LOGO */
 .logo {
-    color: #fff; 
-    /* Texto branco */
-
-    font-size: 2rem; 
-    /* Texto grande */
-
-    font-weight: bold; 
-    /* Negrito */
-
-    text-decoration: none; 
-    /* Remove sublinhado de link */
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
 }
 
-/* =========================
-   LINKS DO MENU
-========================= */
-
+/* MENU */
 nav a {
-    color: #fff; 
-    /* Links brancos */
-
-    text-decoration: none; 
-    /* Sem sublinhado */
-
-    margin-left: 2rem; 
-    /* Espaço entre links */
-
-    font-size: 1.4rem; 
-    /* Tamanho do texto */
-
-    transition: color 0.3s; 
-    /* Anima mudança de cor */
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 1.4rem;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
-    color: #60a5fa; 
-    /* Azul claro ao passar o mouse */
+    color: #60a5fa;
 }
 
-/* =========================
-   MAIN (CONTEÚDO)
-========================= */
-
+/* =====================================================
+   MAIN
+===================================================== */
 main {
-    padding-top: 140px; 
-    /* Espaço para não ficar atrás do header */
-
-    max-width: 1300px; 
-    /* Largura máxima do conteúdo */
-
-    margin: 0 auto; 
-    /* Centraliza o conteúdo */
-
-    padding: 3rem; 
-    /* Espaçamento interno */
+    padding-top: 130px; /* Espaço para o header fixo */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 3rem;
+    padding-right: 3rem;
 }
 
-/* =========================
+/* =====================================================
    SEÇÕES / CARDS
-========================= */
-
+===================================================== */
 section {
-    background: rgba(15, 23, 42, 0.7); 
-    /* Fundo escuro com transparência */
-
-    margin-bottom: 5rem; 
-    /* Espaço entre seções */
-
-    padding: 4.5rem; 
-    /* Espaço interno */
-
-    border-radius: 24px; 
-    /* Cantos arredondados */
-
-    backdrop-filter: blur(5px); 
-    /* Efeito vidro */
-
-    box-shadow: 0 10px 40px rgba(0,0,0,0.3); 
-    /* Sombra suave */
+    background: rgba(15, 23, 42, 0.7);
+    margin-bottom: 4rem;
+    padding: 3.5rem;
+    border-radius: 24px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
 }
 
-/* =========================
+/* =====================================================
    TÍTULOS E TEXTOS
-========================= */
-
-h1, h2, h3, p, .destaque {
-    text-align: center !important; 
-    /* Força centralização */
-
-    max-width: 1200px; 
-    /* Limita largura do texto */
-
-    margin: 8rem auto; 
-    /* Espaço e centralização */
+===================================================== */
+h1 {
+    font-size: 3.4rem;
+    color: #60a5fa;
+    margin-bottom: 2rem;
 }
 
-/* Tamanhos e cores dos títulos */
-h1 { font-size: 3.8rem; color: #60a5fa; }
-h2 { font-size: 3rem;  color: #7dd3fc; }
-h3 { font-size: 2.4rem; color: #a5b4fc; }
+h2 {
+    font-size: 2.8rem;
+    color: #7dd3fc;
+    margin-bottom: 2rem;
+}
 
-/* Parágrafos */
-p, .destaque {
-    font-size: 1.8rem; 
-    /* Texto maior */
+h3 {
+    font-size: 2.2rem;
+    color: #a5b4fc;
+    margin-bottom: 1.5rem;
+}
 
-    color: #cbd5e1; 
-    /* Cinza claro */
+p {
+    font-size: 1.8rem;
+    color: #cbd5e1;
+    margin-bottom: 1.6rem;
 }
 
 /* Texto em destaque */
 .destaque {
-    font-style: italic; 
-    /* Itálico */
+    font-style: italic;
+    color: #e0f2fe;
 }
 
-/* =========================
-   IMAGENS (PADRÃO ÚNICO)
-========================= */
-
-img, .logo-ai, .ilustra, .chat-ilustra, .meme, .apostila-img, .CHATGPT {
-    display: block !important; 
-    /* Permite centralização */
-
-    margin: 4rem auto !important; 
-    /* Centraliza e espaça */
-
-    max-width: 600px !important; 
-    /* Tamanho máximo */
-
-    width: 100%; 
-    /* Responsivo */
-
-    height: auto; 
-    /* Mantém proporção */
-
-    border-radius: 24px; 
-    /* Cantos arredondados */
-
-    box-shadow: 0 15px 40px rgba(0,0,0,0.5); 
-    /* Sombra forte */
-
-    object-fit: contain; 
-    /* Não distorce a imagem */
+/* =====================================================
+   IMAGENS
+===================================================== */
+img {
+    display: block;
+    margin: 3rem auto;
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
 }
 
 /* Logos menores */
 .logos-ai .logo-ai {
-    max-width: 400px !important;
+    max-width: 380px;
 }
 
-/* =========================
+/* =====================================================
    GRID DE MEMES
-========================= */
-
+===================================================== */
 .grid-memes {
-    display: grid; 
-    /* Ativa grid */
-
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
-    /* Colunas automáticas responsivas */
-
-    gap: 4rem; 
-    /* Espaço entre itens */
-
-    margin: 5rem auto; 
-    /* Espaçamento geral */
-
-    justify-items: center; 
-    /* Centraliza itens */
-
-    max-width: 1400px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
 }
 
-/* =========================
-   CONTATOS
-========================= */
-
+/* =====================================================
+   CONTATO
+===================================================== */
 .contato-links {
-    display: flex; 
-    /* Flexbox */
-
-    flex-wrap: wrap; 
-    /* Quebra linha se precisar */
-
-    justify-content: center; 
-    /* Centraliza */
-
-    gap: 5rem; 
-    /* Espaço entre botões */
-
-    margin: 6rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4rem;
+    margin-top: 4rem;
 }
 
 .botao-contato {
     display: flex;
     align-items: center;
-    justify-content: center;
-
-    gap: 2.5rem; 
-    /* Espaço entre ícone e texto */
-
-    padding: 2.5rem 5rem;
+    gap: 2rem;
+    padding: 2.2rem 4.5rem;
     font-size: 2rem;
-
     color: white;
     text-decoration: none;
-
-    border-radius: 100px; 
-    /* Botão arredondado */
-
-    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
-
-    transition: all 0.4s;
+    border-radius: 100px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
 }
 
 .botao-contato:hover {
-    transform: scale(1.1); 
-    /* Cresce ao passar o mouse */
+    transform: scale(1.08);
 }
 
 /* Cores dos botões */
@@ -305,33 +176,35 @@ img, .logo-ai, .ilustra, .chat-ilustra, .meme, .apostila-img, .CHATGPT {
 
 /* Ícones */
 .icone-contato {
-    width: 90px;
-    height: 90px;
+    width: 70px;
+    height: 70px;
 }
 
-/* =========================
+/* =====================================================
    FOOTER
-========================= */
-
+===================================================== */
 footer {
-    text-align: center;
-    padding: 6rem;
+    padding: 5rem 2rem;
     color: #94a3b8;
     font-size: 1.6rem;
 }
 
-/* =========================
-   RESPONSIVO (CELULAR)
-========================= */
-
+/* =====================================================
+   RESPONSIVO
+===================================================== */
 @media (max-width: 768px) {
-    img { 
-        max-width: 90% !important; 
-        /* Imagens menores no celular */
+
+    nav a {
+        margin-left: 1rem;
+        font-size: 1.2rem;
     }
 
-    .botao-contato { 
-        padding: 2rem 4rem; 
-        font-size: 1.8rem; 
+    h1 {
+        font-size: 2.6rem;
     }
+
+    img {
+        max-width: 90%;
+    }
+
 }
